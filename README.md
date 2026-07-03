@@ -1,6 +1,6 @@
 # 🎬 Netflix Content Analytics Dashboard
 
-::: {align="center"}
+
 ### 📊 Interactive Microsoft Excel Dashboard for Netflix Movies & TV Shows Analysis
 
 ![Dashboard](Screenshots/Dasboard.png)
